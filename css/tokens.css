@@ -17,6 +17,8 @@
   --cyan: #00d8f5;
   --hero-bg: var(--electric);
   --hero-ink: #ffffff;
+  --hero-geometry: rgba(255, 255, 255, 0.14);
+  --surface-geometry: rgba(0, 87, 255, 0.12);
   --nav-bg: var(--navy);
   --nav-ink: #ffffff;
   --footer-bg: var(--navy);
@@ -88,6 +90,8 @@ html[data-theme="dark"] {
   --cyan: #00d8f5;
   --hero-bg: #102448;
   --hero-ink: #ffffff;
+  --hero-geometry: rgba(255, 255, 255, 0.1);
+  --surface-geometry: rgba(0, 216, 245, 0.13);
   --nav-bg: #030b19;
   --nav-ink: #ffffff;
   --footer-bg: #030b19;
