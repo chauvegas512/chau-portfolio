@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects · Chau Dang</title>
+<meta name="description" content="Projects and equity research by Chau Dang.">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;600;700;800&family=IBM+Plex+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/site.css">
+<script src="js/theme.js"></script>
+<script src="js/filter.js" defer></script>
+</head>
+<body>
+
+<nav class="nav" aria-label="Main">
+  <!-- EDIT: your name; links back to the home page -->
+  <a class="nav-name" href="index.html">Chau Dang</a>
+  <a href="about.html">About</a>
+  <a href="research.html">Research</a>
+  <a href="work.html" aria-current="page">Projects</a>
+</nav>
+
+<main>
+  <header class="page-head">
+    <h1>Projects</h1>
+    <hr class="short-rule">
+    <!-- EDIT: one line on how to read this page. Students: say what these projects were for (course, lab, thesis, side project). -->
+    <p>Selected financial analysis and startup ecosystem projects.</p>
+  </header>
+
+  <section class="section flush-top" aria-label="Work list">
+    <div class="wrap">
+
+      <!-- Filters: each button's data-filter matches an entry's data-type. Delete buttons you don't need (e.g. Papers, if you have none yet). -->
+      <div class="filters" role="group" aria-label="Filter by type">
+        <button type="button" class="filter" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="filter" data-filter="project" aria-pressed="false">Projects</button>
+      </div>
+
+      <!-- One .year-group per year; one .entry per item. Only the title is required: drop the authors line,
+           the description, the tags or any link you don't have. The first line ("Journal · Name") is the type and venue.
+           Papers/preprints use data-type="paper"; theses and course/lab/personal work use "project". -->
+      <section class="year-group" aria-labelledby="equity-research">
+        <h2 class="year" id="equity-research">Equity research</h2>
+        <article class="entry" data-type="project">
+          <p class="when">HOSE: MWG</p>
+          <h3>Mobile World Investment Corporation</h3>
+          <p>Equity valuation of one of Vietnam’s leading retail groups using financial modeling and valuation techniques.</p>
+          <div class="tags"><span class="tag">DCF</span><span class="tag">SOTP</span></div>
+        </article>
+        <article class="entry" data-type="project">
+          <p class="when">HOSE: FRT</p>
+          <h3>FPT Retail</h3>
+          <p>Equity research and valuation of pharmacy and technology retail businesses through segment-based financial analysis.</p>
+          <div class="tags"><span class="tag">DCF</span><span class="tag">Comparable companies</span><span class="tag">SOTP</span></div>
+        </article>
+        <article class="entry" data-type="project">
+          <p class="when">HOSE: SIP</p>
+          <h3>Saigon VRG Investment Corporation</h3>
+          <p>Corporate valuation focused on financial performance and the valuation of business components.</p>
+          <div class="tags"><span class="tag">DCF</span><span class="tag">SOTP</span></div>
+        </article>
+      </section>
+
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <a href="index.html">© 2026 Chau Dang</a>
+  <button type="button" class="toggle" data-theme-toggle aria-pressed="false"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 1.5a6.5 6.5 0 0 0 0 13z" fill="currentColor"/></svg><span data-theme-label>Dark</span></button>
+  <a href="https://github.com/tuannguyen8390/sciencefolio" rel="noopener">Built with Sciencefolio</a>
+</footer>
+
+</body>
+</html>
