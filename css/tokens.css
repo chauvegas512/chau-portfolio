@@ -8,15 +8,26 @@
 
 :root {
   /* ---- neutrals ------------------------------------------------------- */
-  --paper: #f3f2f2;
-  --ink: #201e1d;
-  --surface: #eceae4;
+  --paper: #ffffff;
+  --ink: #071a3d;
+  --surface: #eaf3ff;
+  --navy: #071a3d;
+  --royal: #1748c8;
+  --electric: #0057ff;
+  --cyan: #00d8f5;
+  --hero-bg: var(--electric);
+  --hero-ink: #ffffff;
+  --nav-bg: var(--navy);
+  --nav-ink: #ffffff;
+  --footer-bg: var(--navy);
+  --footer-ink: #ffffff;
+  --accent-contrast: #ffffff;
 
   /* ---- 2) ACCENT ------------------------------------------------------
      Ships as plain ink: no color, no shared brand. Pick one (light + dark
      values; the dark one needs to be lighter so it stays readable).        */
-  --accent-light: #5eb2f2;
-  --accent-dark: #8cc9ff;
+  --accent-light: var(--electric);
+  --accent-dark: var(--cyan);
   /* --accent-light: #2545d3;  --accent-dark: #8aa2ff;   cobalt  */
   /* --accent-light: #1e6f50;  --accent-dark: #6fd1a8;   forest  */
   /* --accent-light: #b4552d;  --accent-dark: #f0a07c;   rust    */
@@ -68,8 +79,19 @@ html[data-pack="serif"] {
 
 /* ---- dark mode (toggle in the footer) ---------------------------------- */
 html[data-theme="dark"] {
-  --paper: #141312;
-  --ink: #f3f2f2;
-  --surface: #1d1b19;
+  --paper: #071326;
+  --ink: #f4f8ff;
+  --surface: #102448;
+  --navy: #030b19;
+  --royal: #82aaff;
+  --electric: #3977ff;
+  --cyan: #00d8f5;
+  --hero-bg: #102448;
+  --hero-ink: #ffffff;
+  --nav-bg: #030b19;
+  --nav-ink: #ffffff;
+  --footer-bg: #030b19;
+  --footer-ink: #ffffff;
+  --accent-contrast: #071a3d;
   --accent: var(--accent-dark);
 }
