@@ -1,13 +1,12 @@
 (function () {
   var awards = window.SF_AWARDS;
-  var featuredContainer = document.querySelector('[data-awards-featured]');
   var galleryContainer = document.querySelector('[data-certificate-gallery]');
   var filterContainer = document.querySelector('[data-award-filters]');
   var archiveContainer = document.querySelector('[data-award-archive]');
   var archiveToggle = document.querySelector('[data-award-toggle]');
   var lightbox = document.querySelector('[data-certificate-lightbox]');
 
-  if (!Array.isArray(awards) || !featuredContainer || !galleryContainer || !filterContainer || !archiveContainer || !archiveToggle || !lightbox) {
+  if (!Array.isArray(awards) || !galleryContainer || !filterContainer || !archiveContainer || !archiveToggle || !lightbox) {
     throw new Error('Honors section could not be initialized: required data or markup is missing.');
   }
 
@@ -96,34 +95,6 @@
     return button;
   }
 
-  function createFeaturedCard(award, index) {
-    var card = createElement('article', 'award-featured-card' + (index === 0 ? ' award-featured-card--lead' : ''));
-    var galleryIndex = galleryAwards.findIndex(function (item) { return item.id === award.id; });
-
-    if (galleryIndex >= 0) {
-      card.appendChild(createPreviewButton(award, galleryIndex, 'award-featured-preview'));
-    } else {
-      card.appendChild(createUnavailablePreview('Certificate preview unavailable'));
-    }
-
-    var content = createElement('div', 'award-featured-content');
-    content.appendChild(createElement('p', 'award-category', award.category));
-    content.appendChild(createElement('h3', 'award-title', award.title));
-    content.appendChild(createElement('p', 'award-issuer', award.issuer));
-
-    var date = createElement('time', 'award-date', formatDate(award.date));
-    date.dateTime = award.date;
-    content.appendChild(date);
-
-    if (award.description) {
-      content.appendChild(createElement('p', 'award-description', award.description));
-    }
-
-    content.appendChild(createCertificateLink(award));
-    card.appendChild(content);
-    return card;
-  }
-
   function createGalleryItem(award, index) {
     var figure = createElement('figure', 'certificate-gallery-item');
     figure.appendChild(createPreviewButton(award, index, 'certificate-gallery-preview'));
@@ -133,14 +104,6 @@
     caption.appendChild(createCertificateLink(award));
     figure.appendChild(caption);
     return figure;
-  }
-
-  function renderFeatured() {
-    awards.filter(function (award) { return award.featured; })
-      .sort(byNewest)
-      .forEach(function (award, index) {
-        featuredContainer.appendChild(createFeaturedCard(award, index));
-      });
   }
 
   function renderGallery() {
@@ -191,10 +154,12 @@
     details.appendChild(createElement('p', 'honors-archive-issuer', award.issuer));
     item.appendChild(details);
 
-    var meta = createElement('div', 'honors-archive-meta');
-    meta.appendChild(createElement('span', 'award-category', award.category));
-    meta.appendChild(createCertificateLink(award));
-    item.appendChild(meta);
+    var category = createElement('span', 'award-category honors-archive-category', award.category);
+    item.appendChild(category);
+
+    var certificateLink = createCertificateLink(award);
+    certificateLink.classList.add('honors-archive-action');
+    item.appendChild(certificateLink);
     return item;
   }
 
@@ -272,7 +237,6 @@
     renderArchive();
   });
 
-  renderFeatured();
   renderGallery();
   renderFilters();
   renderArchive();
