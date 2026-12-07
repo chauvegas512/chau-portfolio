@@ -115,6 +115,52 @@
       </div>
     </div>
   </section>
+
+  <section class="section honors-section" id="honors" aria-labelledby="honors-h">
+    <div class="wrap honors-wrap">
+      <div class="section-head honors-heading">
+        <h2 id="honors-h">Honors &amp; Awards</h2>
+        <hr class="short-rule">
+        <p>Recognition, achievements &amp; milestones.</p>
+      </div>
+
+      <h3 class="honors-label">Featured honors</h3>
+      <div class="honors-featured" data-awards-featured></div>
+
+      <div class="section-head honors-subhead">
+        <h3>Certificate gallery</h3>
+        <hr class="short-rule">
+      </div>
+      <div class="certificate-gallery" data-certificate-gallery></div>
+
+      <div class="section-head honors-subhead">
+        <h3>Honors archive</h3>
+        <hr class="short-rule">
+      </div>
+      <div class="honors-filters" data-award-filters role="group" aria-label="Filter honors by category"></div>
+      <ol class="honors-archive" data-award-archive aria-live="polite"></ol>
+      <button class="honors-toggle" type="button" data-award-toggle hidden>View All Honors</button>
+    </div>
+
+    <dialog class="certificate-lightbox" data-certificate-lightbox aria-labelledby="certificate-lightbox-title">
+      <div class="certificate-lightbox-head">
+        <h2 id="certificate-lightbox-title" data-lightbox-title>Certificate preview</h2>
+        <button class="certificate-lightbox-close" type="button" data-lightbox-close>Close</button>
+      </div>
+      <div class="certificate-lightbox-view">
+        <button class="certificate-lightbox-nav" type="button" data-lightbox-previous aria-label="Previous certificate">Previous</button>
+        <div class="certificate-lightbox-image-wrap">
+          <img data-lightbox-image alt="">
+          <p class="certificate-fallback" data-lightbox-fallback role="status" aria-live="polite" hidden>Full preview unavailable. You can still open the certificate in Google Drive.</p>
+        </div>
+        <button class="certificate-lightbox-nav" type="button" data-lightbox-next aria-label="Next certificate">Next</button>
+      </div>
+      <div class="certificate-lightbox-foot">
+        <p data-lightbox-meta></p>
+        <a class="certificate-drive-link" data-lightbox-link href="#" target="_blank" rel="noopener noreferrer">View Certificate in Google Drive</a>
+      </div>
+    </dialog>
+  </section>
 </main>
 
 <footer class="foot">
@@ -123,5 +169,7 @@
   <a href="https://github.com/tuannguyen8390/sciencefolio" rel="noopener">Built with Sciencefolio</a>
 </footer>
 
+<script src="js/awards-data.js" defer></script>
+<script src="js/awards.js" defer></script>
 </body>
 </html>

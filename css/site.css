@@ -219,6 +219,275 @@ img { max-width: 100%; display: block; }
   justify-content: center;
 }
 
+/* ---- honors and awards -------------------------------------------------- */
+.honors-wrap { max-width: 1100px; }
+.honors-heading { margin-bottom: 56px; }
+.honors-heading p { max-width: none; margin: 18px auto 0; font-size: 18px; }
+.honors-label {
+  margin: 0 0 18px;
+  color: var(--royal);
+  font-family: var(--font-label);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-align: center;
+  text-transform: uppercase;
+}
+.honors-featured {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+.award-featured-card {
+  min-width: 0;
+  padding: 16px;
+  background: var(--surface);
+}
+.award-featured-card--lead {
+  grid-column: span 2;
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(230px, 0.9fr);
+  align-items: center;
+  gap: 24px;
+}
+.award-featured-preview,
+.certificate-gallery-preview {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  background: var(--paper);
+  cursor: pointer;
+}
+.award-featured-preview { aspect-ratio: 4 / 3; }
+.award-featured-preview img,
+.certificate-gallery-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: var(--paper);
+}
+.certificate-preview-label {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  padding: 6px 9px;
+  background: var(--nav-bg);
+  color: var(--nav-ink);
+  font-family: var(--font-label);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.award-featured-preview:hover img,
+.certificate-gallery-preview:hover img { transform: scale(1.02); }
+.award-featured-content { min-width: 0; }
+.award-category {
+  margin: 0;
+  color: var(--royal);
+  font-family: var(--font-label);
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.award-title {
+  margin: 8px 0 0;
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: var(--head-weight);
+  line-height: 1.25;
+}
+.award-issuer,
+.award-description {
+  margin: 9px 0 0;
+  font-size: 14px;
+  line-height: 1.55;
+}
+.award-date,
+.honors-archive-date {
+  display: block;
+  margin-top: 9px;
+  color: var(--royal);
+  font-family: var(--font-label);
+  font-size: 11px;
+  letter-spacing: 0.04em;
+}
+.certificate-drive-link {
+  display: inline-block;
+  margin-top: 14px;
+  padding: 7px 10px;
+  border: 2px solid var(--ink);
+  color: var(--ink);
+  font-family: var(--font-label);
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+.certificate-drive-link:hover {
+  background: var(--ink);
+  color: var(--paper);
+}
+.certificate-unavailable {
+  display: inline-block;
+  margin-top: 14px;
+  color: var(--royal);
+  font-family: var(--font-label);
+  font-size: 11px;
+}
+.certificate-fallback {
+  display: grid;
+  width: 100%;
+  min-height: 160px;
+  place-items: center;
+  margin: 0;
+  padding: 24px;
+  background: var(--surface);
+  color: var(--ink);
+  font-family: var(--font-label);
+  font-size: 12px;
+  line-height: 1.5;
+  text-align: center;
+}
+.award-featured-preview .certificate-fallback,
+.certificate-gallery-preview .certificate-fallback { aspect-ratio: 4 / 3; }
+.honors-subhead { margin: 72px 0 32px; }
+.honors-subhead h3 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(22px, 2.8vw, 32px);
+  font-weight: var(--head-weight);
+  letter-spacing: var(--head-tracking);
+  text-transform: uppercase;
+}
+.honors-subhead .short-rule { margin-top: 16px; }
+.certificate-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+}
+.certificate-gallery-item { min-width: 0; margin: 0; }
+.certificate-gallery-preview { aspect-ratio: 4 / 3; }
+.certificate-gallery-caption { padding-top: 12px; }
+.certificate-gallery-title {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: var(--title-weight);
+  line-height: 1.4;
+}
+.certificate-gallery-caption .certificate-drive-link { margin-top: 8px; }
+.honors-filters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin: 0 auto 32px;
+}
+.honors-archive {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+}
+.honors-archive-entry {
+  display: grid;
+  grid-template-columns: 120px minmax(0, 1fr) minmax(180px, 0.45fr);
+  align-items: start;
+  gap: 12px 24px;
+  padding: 18px 0;
+}
+.honors-archive-date { margin-top: 2px; }
+.honors-archive-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: var(--title-weight);
+  line-height: 1.4;
+}
+.honors-archive-issuer {
+  margin: 5px 0 0;
+  font-size: 13px;
+  line-height: 1.45;
+}
+.honors-archive-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 0 12px;
+}
+.honors-archive-meta .certificate-drive-link,
+.honors-archive-meta .certificate-unavailable { margin-top: 0; }
+.honors-toggle { display: block; margin: 30px auto 0; }
+.honors-toggle[hidden] { display: none; }
+.certificate-lightbox {
+  width: min(94vw, 1100px);
+  max-width: none;
+  max-height: 92vh;
+  padding: 22px;
+  border: 2px solid var(--ink);
+  background: var(--paper);
+  color: var(--ink);
+}
+.certificate-lightbox::backdrop { background: rgba(3, 11, 25, 0.84); }
+.certificate-lightbox-head,
+.certificate-lightbox-foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+.certificate-lightbox-head h2 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: var(--head-weight);
+  line-height: 1.3;
+}
+.certificate-lightbox-close,
+.certificate-lightbox-nav {
+  padding: 8px 12px;
+  border: 2px solid var(--ink);
+  background: transparent;
+  color: var(--ink);
+  font-family: var(--font-label);
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.certificate-lightbox-close:hover,
+.certificate-lightbox-nav:hover:not(:disabled) {
+  background: var(--ink);
+  color: var(--paper);
+}
+.certificate-lightbox-nav:disabled { opacity: 0.45; cursor: default; }
+.certificate-lightbox-view {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 16px;
+  margin-top: 20px;
+}
+.certificate-lightbox-image-wrap {
+  display: grid;
+  min-height: 220px;
+  place-items: center;
+  background: var(--surface);
+}
+.certificate-lightbox-image-wrap img {
+  width: 100%;
+  max-height: 68vh;
+  object-fit: contain;
+}
+.certificate-lightbox-foot { margin-top: 16px; }
+.certificate-lightbox-foot p { margin: 0; font-size: 13px; }
+.certificate-lightbox-foot .certificate-drive-link { margin-top: 0; }
+
 /* ---- centered columns (home: what I work on) -------------------------- */
 .cols3 {
   display: grid;
@@ -487,6 +756,14 @@ img { max-width: 100%; display: block; }
 .toggle:hover { border-color: var(--cyan); color: var(--cyan); }
 
 /* ---- small screens ------------------------------------------------------ */
+@media (max-width: 900px) {
+  .honors-featured,
+  .certificate-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .award-featured-card--lead { grid-column: 1 / -1; }
+  .honors-archive-entry { grid-template-columns: 105px minmax(0, 1fr); }
+  .honors-archive-meta { grid-column: 2; }
+}
+
 @media (max-width: 720px) {
   .cols3 { grid-template-columns: 1fr; }
   .year-group { grid-template-columns: minmax(0, 1fr); gap: 32px; }
@@ -501,4 +778,25 @@ img { max-width: 100%; display: block; }
   .about-intro .prose { font-size: 16px; line-height: 1.7; }
   .about-intro .prose p:first-of-type { font-size: 17px; }
   .about-intro .btn-row { margin-top: 28px; }
+  .honors-section { padding-top: 52px; }
+  .honors-heading { margin-bottom: 40px; }
+  .honors-featured,
+  .certificate-gallery { grid-template-columns: minmax(0, 1fr); }
+  .award-featured-card--lead {
+    grid-column: 1;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .honors-subhead { margin-top: 56px; }
+  .honors-archive-entry { grid-template-columns: minmax(0, 1fr); gap: 7px; padding: 16px 0; }
+  .honors-archive-meta { grid-column: 1; }
+  .certificate-lightbox { padding: 14px; }
+  .certificate-lightbox-view {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .certificate-lightbox-image-wrap { grid-column: 1 / -1; grid-row: 1; }
+  .certificate-lightbox-nav[data-lightbox-previous] { grid-column: 1; }
+  .certificate-lightbox-nav[data-lightbox-next] { grid-column: 2; }
+  .certificate-lightbox-foot { display: block; }
+  .certificate-lightbox-foot .certificate-drive-link { margin-top: 12px; }
 }
